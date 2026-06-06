@@ -12,6 +12,8 @@
             --card-bg: #1e1e1e;
             --text-color: #ffffff;
             --text-muted: #a0a0a0;
+            --whatsapp-color: #25D366;
+            --whatsapp-hover: #20ba5a;
         }
 
         * {
@@ -101,12 +103,37 @@
             font-weight: 700;
         }
 
+        /* تنسيق قسم وزر الواتساب */
+        .whatsapp-container {
+            text-align: center;
+            margin: 50px 0 20px 0;
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: var(--whatsapp-color);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: var(--whatsapp-hover);
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+        }
+
         footer {
             text-align: center;
             padding: 30px 20px;
             color: var(--text-muted);
             border-top: 1px solid #333;
-            margin-top: 50px;
+            margin-top: 30px;
         }
     </style>
 </head>
@@ -147,6 +174,11 @@
                 </div>
             </div>
 
+        </div>
+
+        <!-- قسم زر الواتساب -->
+        <div class="whatsapp-container">
+            <a href="https://wa.me/967775758933" target="_blank" class="whatsapp-btn">Chat on WhatsApp</a>
         </div>
     </div>
 
