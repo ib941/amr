@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمال | عمرو</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #6c5ce7;
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-color: #ffffff;
+            --text-muted: #a0a0a0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(180deg, #1a1a2e 0%, var(--bg-color) 100%);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #a29bfe, #6c5ce7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(108, 92, 231, 0.2);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        .card-content {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .card-category {
+            display: inline-block;
+            background-color: rgba(108, 92, 231, 0.1);
+            color: #a29bfe;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--text-muted);
+            border-top: 1px solid #333;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ملف أعمال | عمرو</h1>
+        <p>مصمم جرافيك | متخصص في الهويات البصرية والبوسترات الإعلانية</p>
+    </header>
+
+    <div class="container">
+        <div class="portfolio-grid">
+            
+            <!-- المشروع الأول: هوية شاملة -->
+            <div class="card">
+                <img src="IMG-20260604-WA0025.jpg" alt="هوية بصرية شاملة - طيبة" class="card-image">
+                <div class="card-content">
+                    <h2 class="card-title">مشروع "طيبة"</h2>
+                    <span class="card-category">هوية بصرية شاملة</span>
+                </div>
+            </div>
+
+            <!-- المشروع الثاني: بوسترات دعائية -->
+            <div class="card">
+                <img src="IMG-20260604-WA0019.jpg" alt="بوستر دعائي - تمكين أونلاين" class="card-image">
+                <div class="card-content">
+                    <h2 class="card-title">حملة "تمكين أونلاين"</h2>
+                    <span class="card-category">بوسترات دعائية</span>
+                </div>
+            </div>
+
+            <!-- المشروع الثالث: بوسترات منتجات -->
+            <div class="card">
+                <img src="IMG-20260604-WA0018.jpg" alt="بوستر منتج - عطور غنى" class="card-image">
+                <div class="card-content">
+                    <h2 class="card-title">عطور "غنى"</h2>
+                    <span class="card-category">تصميم بوسترات منتجات</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 | تم التصميم بكل حب</p>
+    </footer>
+
+</body>
+</html>
